@@ -6,7 +6,7 @@ import os #Operating System related functions will be loaded ( already in python
 load_dotenv()
 
 st.set_page_config(page_title='Vatavaran❄️ : The Weather App')
-API_KEY = os.getenv('Weather_API_KEY')
+API_KEY = os.getenv('WEATHER_API_KEY')
 
 st.title("WEATHER APP🌦️")
 st.write('Enter the city name and click the button to fetch weather data')
